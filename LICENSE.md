@@ -21,7 +21,7 @@ You are welcome to share a link to this repository.
 While this repository is public, GitHub's Terms of Service allow other users to view it and to fork it on GitHub. This license does not limit that right, and it does not grant anything beyond it. You may use such a fork to suggest changes with a pull request.
 
 ## Third parties
-This license only covers the parts made for this project. HAO and the code based on it stay under the MIT license, see `HAO-LICENSE.txt`. Code based on Apple's XNU kernel stays under the Apple Public Source License 2.0. You may use and share those parts as their own licenses allow. macOS, its drivers, kexts, the Kernel Debug Kit and all data derived from them belong to Apple. NullMoth and Liberator belong to their owners and have their own license. Nothing here grants rights to their work or names.
+This license only covers the parts made for this project. HAO and the code based on it stay under the MIT license, see `HAO-MIT.txt`. Code based on Apple's XNU kernel stays under the Apple Public Source License 2.0. You may use and share those parts as their own licenses allow. macOS, its drivers, kexts, the Kernel Debug Kit and all data derived from them belong to Apple. NullMoth and Liberator belong to their owners and have their own license. Nothing here grants rights to their work or names.
 
 ## No warranty
 The project is provided "as is", without any warranty. As far as the law allows, the author is not liable for any damage, data loss or other problems caused by using it.

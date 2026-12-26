@@ -78,7 +78,7 @@ This is experimental, use it at your own risk. Do not use it without a backup or
 Needs Apple's Command Line Tools. Unpack `source.zip` and run `bash source/patchboot/bauen.sh`, the app appears in `source`. Comments are in German.
 
 ## Credits
-- [HAO](https://github.com/lythka/hao-runtime) by lythka (MIT, see [HAO-LICENSE.txt](HAO-LICENSE.txt)): translation of programs, kernel repairs and display helpers. Our changes to it are in `source.zip` under `hao/aenderungen` and `kern`.
+- [HAO](https://github.com/lythka/hao-runtime) by lythka (MIT, see [HAO-MIT.txt](HAO-MIT.txt)): translation of programs, kernel repairs and display helpers. Our changes to it are in `source.zip` under `hao/aenderungen` and `kern`.
 - Apple's open source kernel [XNU](https://github.com/apple-oss-distributions/xnu) (Apple Public Source License 2.0): `IntelCommpage.kext`, built with HAO, contains code based on it.
 - [AMD_Vanilla](https://github.com/AMD-OSX/AMD_Vanilla) and Shaneee: the "Fix PAT" idea for Ryzen
 - [Dortania](https://github.com/dortania): Kernel Debug Kit downloads and the drivers of OpenCore Legacy Patcher
